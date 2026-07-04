@@ -1,0 +1,13 @@
+# Build outputs
+*.exe
+*.pdb
+
+# Dependencies
+lib/
+pdfsharp_temp.zip
+pdfsharp_temp_extracted/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
